@@ -39,7 +39,7 @@ class AdminRegisterController extends Controller
         return redirect()->route('verification.notice');
     }
 
-    public function showLoginForm()
+    public function loginForm()
 {
     return view('auth.login_admin');
 }
